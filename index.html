@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lapfinder - Find Your Perfect Student Laptop</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Lapfinder helps Indian students choose the perfect laptop for Engineering, Medical, Law, Commerce, or Creative Design. Find options by budget, brand, and unique features. Created by Soham.">
+  <meta name="keywords" content="student laptops india, laptop finder, laptop recommendation, engineering laptop, medical student laptop, law laptop, buy laptop online india">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Gradients -->
+  <div class="bg-gradient-glow blob-1"></div>
+  <div class="bg-gradient-glow blob-2"></div>
+  <div class="bg-gradient-glow blob-3"></div>
+
+  <!-- Navigation Bar -->
+  <header class="main-header" id="main-header">
+    <div class="header-container">
+      <div class="logo" id="logo-container">
+        <i data-lucide="graduation-cap" class="logo-icon"></i>
+        <span class="logo-text">Lapfinder</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#finder-console" class="nav-link">Laptop Finder</a>
+        <a href="#laptop-grid-section" class="nav-link">All Laptops</a>
+      </nav>
+      <div class="student-hub">
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Switch Light/Dark Mode">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon hidden"></i>
+        </button>
+        <span class="hub-tag"><i data-lucide="sparkles"></i> AI Recommendation Engine v2.5</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-title animate-fade-in">
+        Discover the Ultimate Laptop For <span class="gradient-text">Your Education</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-in-delay">
+        Indian students, match your major, budget, and brand preference with the perfect campus partner. We analyze over 100 configurations for specs, values, and unique features. Created by Soham.
+      </p>
+
+      <!-- Interactive Quiz Trigger -->
+      <div class="hero-quiz-trigger animate-fade-in-delay">
+        <button class="quiz-trigger-btn" id="quiz-trigger-btn">
+          <i data-lucide="sparkles" class="text-cyan"></i>
+          <span>Not sure? Take the 1-Minute Smart Quiz</span>
+          <i data-lucide="arrow-right" class="arrow-icon"></i>
+        </button>
+      </div>
+
+      <!-- Prominent Global Search Bar -->
+      <div class="hero-search-box animate-fade-in-delay">
+        <div class="global-search-container glassmorphism">
+          <i data-lucide="search" class="global-search-icon"></i>
+          <input type="text" id="global-search-input" placeholder="Type what you want (e.g., 'MacBook Air', 'OLED screen under 70000', 'RTX 4060 for AutoCAD')...">
+          <button class="global-search-btn" id="global-search-btn">Search Laptops</button>
+        </div>
+      </div>
+      
+      <!-- Quick Stream Selector -->
+      <div class="stream-quick-select animate-fade-in-delay2">
+        <p class="select-label">Select your specific field of study to begin matching:</p>
+        
+        <div class="stream-groups-container">
+          <!-- Group 1: Computing & Tech -->
+          <div class="stream-group">
+            <h4 class="stream-group-title"><i data-lucide="terminal"></i> Computing & Tech</h4>
+            <div class="stream-cards-grid">
+              <div class="stream-card" data-stream="cs">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="terminal" class="stream-icon text-violet"></i></div>
+                <h3>Computer Science & IT</h3>
+                <p>Virtualization, compilation, RAM</p>
+              </div>
+              <div class="stream-card" data-stream="ds_ai">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="binary" class="stream-icon text-pink"></i></div>
+                <h3>Data Science & AI</h3>
+                <p>Local ML models, CUDA cores</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group 2: Core Engineering -->
+          <div class="stream-group">
+            <h4 class="stream-group-title"><i data-lucide="settings"></i> Core Engineering</h4>
+            <div class="stream-cards-grid">
+              <div class="stream-card" data-stream="mechanical">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="wrench" class="stream-icon text-cyan"></i></div>
+                <h3>Mechanical Eng.</h3>
+                <p>3D CAD, SolidWorks, rendering</p>
+              </div>
+              <div class="stream-card" data-stream="electrical">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="zap" class="stream-icon text-amber"></i></div>
+                <h3>Electrical Eng.</h3>
+                <p>MATLAB, Circuit solvers, CPU</p>
+              </div>
+              <div class="stream-card" data-stream="civil">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="hard-hat" class="stream-icon text-emerald"></i></div>
+                <h3>Civil Engineering</h3>
+                <p>AutoCAD, structural modeling</p>
+              </div>
+              <div class="stream-card" data-stream="chemical">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="flask" class="stream-icon text-pink"></i></div>
+                <h3>Chemical Eng.</h3>
+                <p>Aspen process simulation, CPU</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group 3: Professional, Creative & Humanities -->
+          <div class="stream-group">
+            <h4 class="stream-group-title"><i data-lucide="briefcase"></i> Sciences, Humanities & Business</h4>
+            <div class="stream-cards-grid">
+              <div class="stream-card" data-stream="medical">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="stethoscope" class="stream-icon text-cyan"></i></div>
+                <h3>Medical Science</h3>
+                <p>Anatomy sketch, long battery</p>
+              </div>
+              <div class="stream-card" data-stream="commerce">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="bar-chart-3" class="stream-icon text-emerald"></i></div>
+                <h3>Commerce & MBA</h3>
+                <p>Heavy Excel sheet multitasking</p>
+              </div>
+              <div class="stream-card" data-stream="law">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="scale" class="stream-icon text-amber"></i></div>
+                <h3>Law & Humanities</h3>
+                <p>Long typing sessions, text screen</p>
+              </div>
+              <div class="stream-card" data-stream="creative">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="palette" class="stream-icon text-pink"></i></div>
+                <h3>Creative & Design</h3>
+                <p>Color grading accuracy, rendering</p>
+              </div>
+              <div class="stream-card" data-stream="business">
+                <div class="stream-card-glow"></div>
+                <div class="stream-icon-container"><i data-lucide="briefcase" class="stream-icon text-violet"></i></div>
+                <h3>Business Purpose</h3>
+                <p>Premium build, battery, keyboard</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Finder Console -->
+  <main class="finder-container" id="finder-console">
+    <div class="section-header">
+      <h2>Interactive <span class="gradient-text">Finder Console</span></h2>
+      <p>Fine-tune details to instantly filter 80 latest configurations</p>
+    </div>
+
+    <div class="finder-grid">
+      <!-- Sidebar Filters Form -->
+      <aside class="filters-sidebar glassmorphism">
+        <div class="filter-group">
+          <div class="filter-header">
+            <h3><i data-lucide="graduation-cap"></i> Major Selected</h3>
+          </div>
+          <select id="major-select" class="custom-select">
+            <option value="all">Select major (Shows overall rating)</option>
+            <optgroup label="Computing & Tech">
+              <option value="cs">Computer Science & IT</option>
+              <option value="ds_ai">Data Science & AI</option>
+            </optgroup>
+            <optgroup label="Core Engineering">
+              <option value="mechanical">Mechanical Engineering</option>
+              <option value="electrical">Electrical & Electronics Eng.</option>
+              <option value="civil">Civil Engineering</option>
+              <option value="chemical">Chemical Engineering</option>
+            </optgroup>
+            <optgroup label="Other Streams">
+              <option value="medical">Medical & Life Sciences</option>
+              <option value="commerce">Commerce, MBA & Finance</option>
+              <option value="law">Law, Arts & Literature</option>
+              <option value="creative">Creative Design & Architecture</option>
+              <option value="business">Business / Professional Work</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-header">
+            <h3><i data-lucide="indian-rupee"></i> Budget Limit</h3>
+            <span class="filter-value-badge" id="budget-badge">₹ 2,00,000</span>
+          </div>
+          <div class="slider-container">
+            <input type="range" id="budget-slider" min="40000" max="250000" step="5000" value="200000" class="custom-slider">
+            <div class="slider-labels">
+              <span>₹40k</span>
+              <span>₹1.4L</span>
+              <span>₹2.5L+</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-header">
+            <h3><i data-lucide="layers"></i> Laptop Type</h3>
+          </div>
+          <div class="checkbox-tags">
+            <label class="tag-checkbox" id="lbl-type-thin">
+              <input type="checkbox" name="type" value="Thin & Light">
+              <span>Thin & Light</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-type-gaming">
+              <input type="checkbox" name="type" value="Gaming">
+              <span>Gaming</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-type-creator">
+              <input type="checkbox" name="type" value="Creator">
+              <span>Creator</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-type-2in1">
+              <input type="checkbox" name="type" value="2-in-1">
+              <span>2-in-1</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-header">
+            <h3><i data-lucide="tag"></i> Brand Preference</h3>
+          </div>
+          <div class="checkbox-tags brands-grid">
+            <label class="tag-checkbox" id="lbl-brand-asus">
+              <input type="checkbox" name="brand" value="ASUS">
+              <span>ASUS</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-acer">
+              <input type="checkbox" name="brand" value="Acer">
+              <span>Acer</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-msi">
+              <input type="checkbox" name="brand" value="MSI">
+              <span>MSI</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-hp">
+              <input type="checkbox" name="brand" value="HP">
+              <span>HP</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-dell">
+              <input type="checkbox" name="brand" value="Dell">
+              <span>Dell</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-lenovo">
+              <input type="checkbox" name="brand" value="Lenovo">
+              <span>Lenovo</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-apple">
+              <input type="checkbox" name="brand" value="Apple">
+              <span>Apple</span>
+            </label>
+            <label class="tag-checkbox" id="lbl-brand-samsung">
+              <input type="checkbox" name="brand" value="Samsung">
+              <span>Samsung</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-header">
+            <h3><i data-lucide="sliders-horizontal"></i> Feature Priorities</h3>
+          </div>
+          <div class="priority-toggles">
+            <label class="toggle-control" id="ctrl-weight">
+              <input type="checkbox" id="priority-weight">
+              <span class="toggle-slider"></span>
+              <span class="toggle-label"><i data-lucide="feather"></i> Ultra-Light (< 1.6kg)</span>
+            </label>
+            <label class="toggle-control" id="ctrl-battery">
+              <input type="checkbox" id="priority-battery">
+              <span class="toggle-slider"></span>
+              <span class="toggle-label"><i data-lucide="battery"></i> All-Day Battery (9h+)</span>
+            </label>
+            <label class="toggle-control" id="ctrl-display">
+              <input type="checkbox" id="priority-display">
+              <span class="toggle-slider"></span>
+              <span class="toggle-label"><i data-lucide="monitor"></i> OLED / Touch / High-Res</span>
+            </label>
+            <label class="toggle-control" id="ctrl-gpu">
+              <input type="checkbox" id="priority-gpu">
+              <span class="toggle-slider"></span>
+              <span class="toggle-label"><i data-lucide="gamepad-2"></i> Dedicated Gaming GPU</span>
+            </label>
+          </div>
+        </div>
+
+        <button class="reset-btn" id="reset-filters-btn">
+          <i data-lucide="rotate-ccw"></i> Reset Filters
+        </button>
+      </aside>
+
+      <!-- Main Results Panel -->
+      <section class="results-panel" id="laptop-grid-section">
+        <div class="results-toolbar glassmorphism">
+          <div class="search-container">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" id="search-input" placeholder="Search models, processors, unique specs...">
+          </div>
+          <div class="sorting-controls">
+            <label for="sort-select">Sort by:</label>
+            <select id="sort-select" class="custom-select-small">
+              <option value="match">Best Match Score</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="name">Name A-Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Laptop Cards Grid -->
+        <div class="laptop-grid" id="laptop-cards-container">
+          <!-- Dynamic cards rendered here -->
+        </div>
+
+        <div class="no-results-state hidden" id="no-results">
+          <i data-lucide="alert-circle" class="no-results-icon"></i>
+          <h3>No Laptops Match Your Filters</h3>
+          <p>Try widening your budget, selecting additional brands, or disabling some feature priorities.</p>
+          <button class="reset-btn" id="reset-no-results-btn">Reset All Filters</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Laptop Detailed Modal -->
+  <div class="modal-overlay hidden" id="details-modal">
+    <div class="modal-container glassmorphism animate-scale-up">
+      <button class="modal-close-btn" id="close-modal-btn">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-grid" id="modal-content-wrapper">
+        <!-- Dynamic modal content loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Smart Finder Quiz Modal -->
+  <div class="modal-overlay hidden" id="quiz-modal">
+    <div class="modal-container glassmorphism animate-scale-up quiz-container">
+      <button class="modal-close-btn" id="close-quiz-btn">
+        <i data-lucide="x"></i>
+      </button>
+      
+      <!-- Quiz Header -->
+      <div class="quiz-header">
+        <h3><i data-lucide="sparkles" class="text-cyan"></i> Lapfinder <span class="gradient-text">Smart Quiz</span></h3>
+        <p>Step <span id="quiz-current-step">1</span> of 4</p>
+      </div>
+
+      <!-- Quiz Progress Bar -->
+      <div class="quiz-progress-bar">
+        <div class="quiz-progress-fill" id="quiz-progress-fill" style="width: 25%;"></div>
+      </div>
+      
+      <!-- Step 1: Major -->
+      <div class="quiz-step active" data-step="1">
+        <h2>What field of study are you in?</h2>
+        <p class="quiz-step-desc">This helps us understand your performance needs (e.g. GPUs for CAD, battery for medicine).</p>
+        <div class="quiz-options-grid" id="quiz-majors-grid">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+      
+      <!-- Step 2: Budget -->
+      <div class="quiz-step" data-step="2">
+        <h2>What is your maximum student budget?</h2>
+        <p class="quiz-step-desc">We will find the absolute best options without exceeding this limit.</p>
+        <div class="quiz-budget-box">
+          <div class="quiz-budget-display" id="quiz-budget-display">₹ 2,00,000</div>
+          <input type="range" id="quiz-budget-slider" min="40000" max="250000" step="5000" value="200000" class="custom-slider">
+          <div class="slider-labels">
+            <span>₹40k</span>
+            <span>₹1.4L</span>
+            <span>₹2.5L+</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Step 3: Brands -->
+      <div class="quiz-step" data-step="3">
+        <h2>Any brand preferences?</h2>
+        <p class="quiz-step-desc">Select one or more. Select none if you are open to any brand.</p>
+        <div class="quiz-brands-grid" id="quiz-brands-grid">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+      
+      <!-- Step 4: Priorities -->
+      <div class="quiz-step" data-step="4">
+        <h2>What features are must-haves for you?</h2>
+        <p class="quiz-step-desc">Select features you cannot compromise on.</p>
+        <div class="quiz-priorities-grid">
+          <label class="quiz-priority-card">
+            <input type="checkbox" id="quiz-pri-weight">
+            <div class="quiz-pri-content">
+              <i data-lucide="feather" class="quiz-pri-icon text-cyan"></i>
+              <h3>Ultra-Lightweight</h3>
+              <p>Under 1.6kg for daily carry</p>
+            </div>
+          </label>
+          <label class="quiz-priority-card">
+            <input type="checkbox" id="quiz-pri-battery">
+            <div class="quiz-pri-content">
+              <i data-lucide="battery" class="quiz-pri-icon text-emerald"></i>
+              <h3>All-Day Battery</h3>
+              <p>9h+ real-world usage</p>
+            </div>
+          </label>
+          <label class="quiz-priority-card">
+            <input type="checkbox" id="quiz-pri-display">
+            <div class="quiz-pri-content">
+              <i data-lucide="monitor" class="quiz-pri-icon text-pink"></i>
+              <h3>Premium Screen</h3>
+              <p>OLED, touchscreen, or high-res</p>
+            </div>
+          </label>
+          <label class="quiz-priority-card">
+            <input type="checkbox" id="quiz-pri-gpu">
+            <div class="quiz-pri-content">
+              <i data-lucide="gamepad-2" class="quiz-pri-icon text-amber"></i>
+              <h3>Dedicated GPU</h3>
+              <p>NVIDIA RTX graphics for CAD/AI</p>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Step 5: Loading / Success Splash -->
+      <div class="quiz-step" data-step="5">
+        <div class="quiz-processing-box" id="quiz-processing-box">
+          <div class="quiz-spinner"></div>
+          <h2>Calculating your best student matches...</h2>
+          <p>Analyzing specs, unique features, and values across 100 laptops...</p>
+        </div>
+        <div class="quiz-results-box hidden" id="quiz-results-box">
+          <h2>Your Top Matches! 🎉</h2>
+          <p>These laptops fit your purpose, budget, and brand preferences best.</p>
+          <div class="quiz-results-grid" id="quiz-results-grid">
+            <!-- Populated dynamically via JS -->
+          </div>
+          <button class="quiz-apply-btn" id="quiz-apply-btn">Apply Matches to Dashboard</button>
+        </div>
+      </div>
+      
+      <!-- Quiz Navigation Footer -->
+      <div class="quiz-navigation" id="quiz-navigation">
+        <button class="quiz-nav-btn prev-btn" id="quiz-prev-btn" disabled>Back</button>
+        <button class="quiz-nav-btn next-btn" id="quiz-next-btn">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comparison Side-by-Side Modal -->
+  <div class="comparison-overlay hidden" id="comparison-modal">
+    <div class="comparison-container glassmorphism animate-scale-up">
+      <div class="comparison-header">
+        <h2><i data-lucide="git-compare"></i> Side-by-Side <span class="gradient-text">Laptop Comparison</span></h2>
+        <button class="modal-close-btn" id="close-comparison-modal-btn">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table" id="comparison-table">
+          <!-- Dynamic comparison table loaded here -->
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Sticky Comparison Drawer -->
+  <div class="comparison-drawer-bar hidden" id="comparison-drawer">
+    <div class="drawer-container">
+      <div class="drawer-info">
+        <i data-lucide="git-compare" class="drawer-icon"></i>
+        <div class="drawer-text">
+          <h4>Compare Laptops</h4>
+          <p><span id="compare-count">0</span> / 3 selected for comparison</p>
+        </div>
+      </div>
+      <div class="drawer-slots" id="drawer-slots-container">
+        <!-- Selected laptop slots -->
+      </div>
+      <div class="drawer-actions">
+        <button class="compare-trigger-btn" id="compare-trigger-btn" disabled>
+          Compare Now <i data-lucide="arrow-right"></i>
+        </button>
+        <button class="clear-compare-btn" id="clear-compare-btn">Clear All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <i data-lucide="graduation-cap"></i>
+        <span>Lapfinder</span>
+      </div>
+      <p>&copy; 2026 Lapfinder. Compiled with up-to-date specs from official e-commerce platforms and brand catalogs. Made with Love ❤️ by Soham.</p>
+      <div class="social-tags">
+        <span>Created by Soham</span>
+        <span class="separator">|</span>
+        <span>Made with Love ❤️</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Include laptop database and application script -->
+  <script src="laptops_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
